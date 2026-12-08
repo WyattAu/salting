@@ -1,10 +1,10 @@
 # salting
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Opinionated Argon2id password hashing for Rust with OWASP-recommended defaults. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [salting](https://docs.rs/salting): v?, 
+- [salting](https://docs.rs/salting): v2.0.1, Opinionated Argon2id password hashing for Rust with OWASP-recommended defaults
 
 ## Docs
 
