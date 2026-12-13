@@ -5,6 +5,9 @@ name: conformance
 # Source of truth: https://github.com/WyattAu/kit-conformance
 on: [push, pull_request]
 
+permissions:
+  contents: read
+
 jobs:
   kit:
     uses: WyattAu/kit-conformance/.github/workflows/conformance.yml@main
