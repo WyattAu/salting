@@ -11,4 +11,4 @@ jobs:
     with:
       tier: a
       all-features: true
-      runs-on: kit-rust # adopt r3
+      runs-on: kit-rust # adopt r4
