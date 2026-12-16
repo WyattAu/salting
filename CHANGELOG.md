@@ -18,6 +18,7 @@ Changelog](https://keepachangelog.com/); versions follow [semver](https://semver
 ## [1.2.2] - 2026-09-12
 
 ### Added
+
 - `tests/config_matrix.rs`: every public config knob behavior-proven -
   all four `Argon2Params` fields (memory/iterations/parallelism/output
   length read back out of the PHC string), all four `Hasher` builders
@@ -41,6 +42,7 @@ Changelog](https://keepachangelog.com/); versions follow [semver](https://semver
 
 ### Added
 
+
 - **Claims proof-back** ([CLAIMS.md](CLAIMS.md)): every performance claim
   in the README mapped to its proof artifact.
 - `benches/iai_hot_path.rs`; iai-callgrind instruction gate proving the
@@ -53,6 +55,7 @@ Changelog](https://keepachangelog.com/); versions follow [semver](https://semver
 ## [1.2.0] - 2026-09-11
 
 ### Added
+
 
 - **Pepper support (REQ-SLT-300..305):** server-side secret mixed into
   hashing as the **Argon2 secret key input** (`K`, RFC 9106) via
@@ -112,6 +115,7 @@ Changelog](https://keepachangelog.com/); versions follow [semver](https://semver
 
 ### Added
 
+
 - API declared stable; semver contract enforced via cargo-semver-checks CI gate.
 - Argon2id password hashing with OWASP-recommended defaults, configurable
   tuning knobs, and a low-memory preset.
@@ -149,6 +153,7 @@ Changelog](https://keepachangelog.com/); versions follow [semver](https://semver
 
 ### Added
 
+
 - Tests: bounds boundary, over-bound/zero/malformed param rejection
   (incl. a 250 ms no-allocation timing bound), plus two fuzz-style
   proptests over arbitrary and param-edited PHC strings (REQ-SLT-107/108).
@@ -156,6 +161,7 @@ Changelog](https://keepachangelog.com/); versions follow [semver](https://semver
 ## [0.2.0] - 2026-09-03
 
 ### Added
+
 
 - Optional zxcvbn-based password strength checking (feature-gated).
 - cargo-fuzz targets (`fuzz_parse`, `fuzz_policy`).
@@ -168,6 +174,7 @@ Changelog](https://keepachangelog.com/); versions follow [semver](https://semver
 ## [0.1.0] - 2026-08-31
 
 ### Added
+
 
 - Argon2id password hashing with OWASP-recommended defaults
   (64 MiB memory, 3 iterations, 4 parallelism threads).
