@@ -12,3 +12,4 @@ jobs:
       tier: a
       all-features: true
       runs-on: kit-rust # adopt final
+# pilot on forgejo 17 1519
