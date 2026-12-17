@@ -13,3 +13,4 @@ jobs:
       all-features: true
       runs-on: kit-rust # adopt final
 # pilot on forgejo 17 1519
+# kit 0047bdf 0015
