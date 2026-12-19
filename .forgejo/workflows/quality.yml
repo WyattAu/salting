@@ -24,3 +24,4 @@ jobs:
 # definitive round a0d44bd 0707
 # TRUE verification round (kit-fj-v1 @ fdfde52) 0839
 # canary on the transformer-rebuilt kit (0840)
+# verification on f8848e1 (estate image, no dtolnay) 2108
