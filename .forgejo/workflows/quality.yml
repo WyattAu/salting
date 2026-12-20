@@ -35,3 +35,4 @@ jobs:
 # verification on kit-fj-v1 (current github main transformed) 0213
 # docs-gate verification (LAN image) 0236
 # verification on kit-fj-v1 (step-level guards) 0316
+# verification on kit-fj-v1 (step-level guards) 0318
