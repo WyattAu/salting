@@ -1,0 +1,7 @@
+on:
+  workflow_dispatch:
+jobs:
+  call:
+    uses: ./.forgejo/workflows/probe-call.yml
+    with:
+      hyp-passed: true

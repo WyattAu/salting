@@ -1,0 +1,32 @@
+# probe under test: workflow_call input visibility
+on:
+  workflow_call:
+    inputs:
+      hyp-default-true:
+        type: boolean
+        required: false
+        default: true
+      plain_default:
+        type: boolean
+        required: false
+        default: true
+      hyp-passed:
+        type: boolean
+        required: false
+      hyp-default-str:
+        type: string
+        required: false
+        default: "str-default"
+jobs:
+  callee:
+    runs-on: ubuntu-latest
+    steps:
+      - name: dump
+        shell: bash
+        run: |
+          echo "CALL_dot_hyp_true: [${{ inputs.hyp-default-true }}]"
+          echo "CALL_brk_hyp_true: [${{ inputs['hyp-default-true'] }}]"
+          echo "CALL_plain: [${{ inputs.plain_default }}]"
+          echo "CALL_hyp_passed: [${{ inputs.hyp-passed }}]"
+          echo "CALL_brk_hyp_passed: [${{ inputs['hyp-passed'] }}]"
+          echo "CALL_hyp_str: [${{ inputs.hyp-default-str }}]"
