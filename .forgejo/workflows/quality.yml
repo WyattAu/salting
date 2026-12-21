@@ -12,6 +12,7 @@ jobs:
       depth: deep
       runner: kit-rust
       tier: a
+      install-toolchain: true
       all-features: true
       runs-on: kit-rust # adopt final
 # pilot on forgejo 17 1519
