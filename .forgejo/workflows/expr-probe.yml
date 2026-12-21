@@ -1,0 +1,32 @@
+name: expr-probe
+on:
+  workflow_dispatch:
+    inputs:
+      hyp-name:
+        description: hyphenated string
+        required: false
+        default: "hyp-default"
+        type: string
+      plain_name:
+        description: plain string
+        required: false
+        default: "plain-default"
+        type: string
+      hyp-bool:
+        description: hyphenated bool
+        required: false
+        default: true
+        type: boolean
+jobs:
+  probe:
+    runs-on: ${{ inputs.runner || 'ubuntu-latest' }}
+    steps:
+      - name: dump
+        shell: bash
+        run: |
+          echo "PROBE_INPUTS: ${{ toJSON(inputs) }}"
+          echo "PROBE_dot_hyp: [${{ inputs.hyp-name }}]"
+          echo "PROBE_brk_hyp: [${{ inputs['hyp-name'] }}]"
+          echo "PROBE_dot_plain: [${{ inputs.plain_name }}]"
+          echo "PROBE_dot_hypbool: [${{ inputs.hyp-bool }}]"
+          echo "PROBE_brk_hypbool: [${{ inputs['hyp-bool'] }}]"
