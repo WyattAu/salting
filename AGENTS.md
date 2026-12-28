@@ -27,3 +27,15 @@ in the estate-keys skill. Dogfood before writing: `gh search code --owner WyattA
 
 - (lessons that cost real debugging time)
 <!-- end hand-authored -->
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Behavior requirements | `REQUIREMENTS.md` |
+| Threat model | `THREAT-MODEL.md` |
+| Claims and verification evidence | `CLAIMS.md` |
+| Pepper management spec | `docs/PEPPER-MANAGEMENT.md` |
+| Security policy | `SECURITY.md` |
+| Implementation | `src/` |
+| History | `CHANGELOG.md` |
