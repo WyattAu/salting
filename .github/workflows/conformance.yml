@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   kit:
-    uses: WyattAu/kit-conformance/.github/workflows/conformance.yml@main
+    uses: WyattAu/kit-conformance/.github/workflows/conformance.yml@4593020dee99dd9dac041ac6c2369de19d25b23e
     with:
       crate-path: .
       msrv: "1.85"
